@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TravelGo - Explore The World</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+   
+    <!-- Normal CSS -->
+    <link rel="stylesheet" href="CSS/main.css">
+</head>
+<body>
+     <!-- NAVBAR -->
+ <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold brand-name" href="#">TravelGo</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+            <ul class="navbar-nav">             
+<li class="nav-item">
+   <a class="nav-link nav-animate active" href="#">        
+      <i class="fas fa-home me-1"></i> Home
+   </a>
+</li>
+                <li class="nav-item">
+                    <a class="nav-link nav-animate" href="#destinations">Destinations</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link nav-animate" href="#tours">Tours</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link nav-animate" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+       <!-- Main Content -->
+<main>
+       <!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-overlay">
+        <div class="hero-content container">
+            <h1>Discover Your Next Adventure</h1>
+            <p> Adventure awaits you. Discover new places with us and unforgettable experiences around the world.</p>
+            <a href="#destinations" class="btn btn-primary btn-lg hero-btn">
+                Start Exploring
+            </a>
+        </div>
+    </div>
+</section>
+
+          <!-- DESTINATIONS SECTION -->
+<section id="destinations" class="destinations-section py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 section-title">Iconic Locations</h2>
+        <div class="row g-4">
+        <!-- Maldives -->
+        <div class="col-md-6 col-lg-4">
+                <div class="card destination-card h-100 shadow-sm">
+                    <img src="Assets/Images/maldives.jpeg" class="card-img-top" alt="Maldives">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Maldives</h5>
+                        <p class="card-text">
+                            Crystal-clear waters, white sandy beaches, and luxurious overwater villas.
+                        </p>
+                        <a href="#" class="btn btn-outline-primary learn-btn">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Fiji -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card destination-card h-100 shadow-sm">
+                    <img src="Assets/Images/fiji.jpeg" class="card-img-top" alt="Fiji">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Fiji</h5>
+                        <p class="card-text">
+                            Tropical paradise filled with coral reefs, rainforests, and adventure.
+                        </p>
+                        <a href="#" class="btn btn-outline-primary learn-btn">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Qatar -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card destination-card h-100 shadow-sm">
+                    <img src="Assets/Images/qatar.jpeg" class="card-img-top" alt="Qatar">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Qatar</h5>
+                        <p class="card-text">
+                            A blend of modern luxury and rich Arabian culture in the heart of the Gulf.
+                        </p>
+                        <a href="#" class="btn btn-outline-primary learn-btn">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+                 <!-- TOURS SECTION -->
+<section id="tours" class="tours-section py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 section-title">Featured Tour Packages</h2>
+        <div class="accordion" id="tourAccordion">
+         <!-- Maldives Tour -->
+        <div class="accordion-item tour-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne"
+                        aria-expanded="true"
+                        aria-controls="collapseOne">
+                        Maldives Luxury Escape
+                    </button>
+                </h2>
+                <div id="collapseOne"
+                    class="accordion-collapse collapse show"
+                    aria-labelledby="headingOne"
+                    data-bs-parent="#tourAccordion">
+                    <div class="accordion-body">
+                        Enjoy a 5-day luxury stay in overwater villas,
+                        snorkeling adventures, and sunset cruises.
+                        <br><br>
+                        <a href="#" class="view-details">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Fiji Tour -->
+            <div class="accordion-item tour-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo"
+                        aria-expanded="false"
+                        aria-controls="collapseTwo">
+                        Fiji Island Adventure
+                    </button>
+                </h2>
+                <div id="collapseTwo"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingTwo"
+                    data-bs-parent="#tourAccordion">
+                    <div class="accordion-body">
+                        A 7-day tropical experience featuring coral reef diving,
+                        rainforest hikes, and cultural village tours.
+                        <br><br>
+                        <a href="#" class="view-details">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Qatar Tour -->
+            <div class="accordion-item tour-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree"
+                        aria-expanded="false"
+                        aria-controls="collapseThree">
+                        Qatar Desert & City Experience
+                    </button>
+                </h2>
+                <div id="collapseThree"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingThree"
+                    data-bs-parent="#tourAccordion">
+                    <div class="accordion-body">
+                        Explore Doha’s skyline, desert safari adventures,
+                        camel rides, and traditional Arabian cuisine.
+                        <br><br>
+                        <a href="#" class="view-details">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+                <!-- CONTACT SECTION -->
+<section id="contact" class="contact-section py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 section-title">Get in Touch</h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <form class="contact-form p-4 shadow rounded bg-white">
+                    <!-- Name -->
+                    <div class="mb-3">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" 
+                               class="form-control" 
+                               placeholder="Enter your full name" 
+                               required>
+                    </div>
+                    <!-- Email -->
+                    <div class="mb-3">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" 
+                               class="form-control" 
+                               placeholder="Enter your email address" 
+                               required>
+                    </div>
+                    <!-- Destination Dropdown -->
+                    <div class="mb-3">
+                        <label class="form-label">Destination of Interest</label>
+                        <select class="form-select" required>
+                            <option selected disabled>Select a destination</option>
+                            <option>Maldives</option>
+                            <option>Fiji</option>
+                            <option>Qatar</option>
+                            <option>Bali</option>
+                            <option>Dubai</option>
+                            <option>Thailand</option>
+                            <option>Greece</option>
+                            <option>Japan</option>
+                            <option>Italy</option>
+                            <option>Turkey</option>
+                            <option>Switzerland</option>
+                        </select>
+                    </div>
+                    <!-- Message -->
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" 
+                                  rows="4" 
+                                  placeholder="Write your message here..." 
+                                  required></textarea>
+                    </div>
+                    <!-- Submit Button -->
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-primary px-4">
+                            Send Message
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+                <!-- FOOTER -->
+<footer class="footer-section py-4">
+    <div class="container text-center">
+        <!-- Social Icons -->
+        <div class="social-icons mb-3">
+            <a href="https://www.facebook.com/" target="_blank" class="social-link"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" class="social-link"><i class="bi bi-instagram"></i></a>
+            <a href="https://twitter.com/" target="_blank" class="social-link"><i class="bi bi-twitter-x"></i></a>
+        </div>
+        <!-- Agency Name -->
+        <h5 class="agency-name">TravelGO</h5>
+        <!-- Copyright -->
+        <p class="mb-0">&copy; 2026 TravelGO. All Rights Reserved.</p>
+    </div>
+
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

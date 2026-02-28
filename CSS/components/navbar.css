@@ -1,0 +1,39 @@
+.brand-name {
+    font-size: 1.35rem;
+    letter-spacing: 1px;
+    transition: 0.3s;   
+    font-style: italic;
+    font-display: auto;
+}
+
+.brand-name:hover {
+    color: #ffd700 !important;
+}
+
+.nav-animate {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-animate::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    background-color: #ffd700;
+    transition: width 0.3s ease;
+}
+
+.nav-animate:hover {
+    color: #ffd700 !important;
+}
+
+.nav-animate:hover::after {
+    width: 100%;
+}
+
+.navbar .nav-link.active {
+    color: #ffd700 !important;
+}
